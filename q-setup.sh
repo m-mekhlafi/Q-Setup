@@ -1,7 +1,7 @@
 #!/bin/bash
 # ==============================================================================
 #  Q-Setup v2.0 | Interactive Debian/Ubuntu Provisioning & Diagnostic Tool
-#  Author: Mohammed Al-Mekhlafi (almekhalfi.me | @CyberSecurity_Q)
+#  Author: Mohammed Al-Mekhlafi (almekhlafi.me | @CyberSecurity_Q)
 # ==============================================================================
 
 KIT="./my_distro_kit"

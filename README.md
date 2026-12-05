@@ -69,7 +69,7 @@ Log out and log back in before launching `Q-Setup`.
 ## Author
 
 **Mohammed Al-Mekhlafi**  
-Website: [almekhalfi.me](https://almekhalfi.me) · GitHub: [@m-mekhlafi](https://github.com/m-mekhlafi) · Telegram: [@CyberSecurity_Q](https://t.me/CyberSecurity_Q)
+Website: [almekhlafi.me](https://almekhlafi.me) · GitHub: [@m-mekhlafi](https://github.com/m-mekhlafi) · Telegram: [@CyberSecurity_Q](https://t.me/CyberSecurity_Q)
 
 ## License
 

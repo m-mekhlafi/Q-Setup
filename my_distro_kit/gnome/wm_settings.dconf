@@ -1,0 +1,7 @@
+[/]
+button-layout=':minimize,maximize,close'
+focus-mode='click'
+num-workspaces=4
+resize-with-right-button=false
+theme='Adwaita'
+workspace-names=@as []

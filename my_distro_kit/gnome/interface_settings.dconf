@@ -1,0 +1,15 @@
+[/]
+accent-color='purple'
+clock-format='12h'
+clock-show-seconds=false
+clock-show-weekday=true
+color-scheme='prefer-dark'
+cursor-size=24
+enable-animations=true
+font-antialiasing='grayscale'
+gtk-theme='Adwaita'
+icon-theme='Adwaita'
+locate-pointer=false
+overlay-scrolling=false
+show-battery-percentage=true
+toolkit-accessibility=false

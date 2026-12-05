@@ -1,0 +1,5 @@
+*.tar.gz
+*.bak
+*.log
+qsetup_error_prompt.txt
+.DS_Store
